@@ -1,5 +1,3 @@
-## Overview
-
 To comply with both [BIDS specification](https://bids-specification.readthedocs.io/en/stable/) and [Snakemake standard](https://snakemake.readthedocs.io/en/v6.5.4/snakefiles/deployment.html#distribution-and-reproducibility), the following directory structure has been adopted (with example intermediate workflows):
 
 ```
