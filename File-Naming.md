@@ -9,7 +9,7 @@ bids(root=’work/<rule.smk_name>’,
         subject=’{subject}’,                     
         from_=’<modality>’,        e.g. T1w
         to=‘<fixed_image>’,        e.g. MNI152NLin2009cAsym
-        suffix=’<xfm_suffix>’      e.g. 0GenericAffine.mat, 1Warp.nii.gz, 1InverseWarp.nii.gz, Composite.h5, InverseComposive.h5
+        suffix=’<xfm_suffix>’      e.g. 0GenericAffine.mat, 1Warp.nii.gz, 1InverseWarp.nii.gz, Composite.h5, InverseComposite.h5
      )     
 
 ```
