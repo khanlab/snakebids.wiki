@@ -1,19 +1,17 @@
 To comply with both [BIDS specification](https://bids-specification.readthedocs.io/en/stable/) and [Snakemake standard](https://snakemake.readthedocs.io/en/v6.5.4/snakefiles/deployment.html#distribution-and-reproducibility), the following directory structure has been adopted (with example intermediate workflows):
 
 ```
-parent_directory
-├── results
-│   └── dataset_description.json
-|   └── sub-001
-|   └── sub-002
-|   └── sub-...
-|   └── sourcedata
-│   │   ├── hippunfold 
-|   │   |   ├── sub-001
-|   │   |   ├── sub-002
-|   │   |   └── sub-...
-|   │   └── freesurfer
-|   │   └── fmriprep
+parent_directory/
+    results/
+        dataset_description.json
+        sub-01/
+        sub-02/
+        sourcedata/
+            hippunfold/
+                 sub-01/
+                 sub-02/
+            freesurfer/
+            fmriprep/
 ```
 
 ### results 
